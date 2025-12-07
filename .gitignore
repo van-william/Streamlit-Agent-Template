@@ -1,0 +1,40 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+build/
+dist/
+*.log
+
+# Virtual envs
+.env
+.env.*
+.venv
+venv/
+
+# Coverage / test artifacts
+.coverage
+.coverage.*
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Streamlit local state
+.streamlit/
+
+# Project-specific
+reference/streamlit/
+
